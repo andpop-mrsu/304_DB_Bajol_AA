@@ -1,0 +1,27 @@
+body { margin: 0; font-family: Arial, sans-serif; color: #222; background: #f7f8fa; }
+.site-header { background: #2b4c7e; padding: 12px 24px; }
+.site-header a { color: #fff; font-size: 18px; font-weight: bold; text-decoration: none; }
+main { max-width: 1200px; margin: 0 auto; padding: 16px 24px 40px; }
+h1 { font-size: 24px; }
+table { border-collapse: collapse; width: 100%; background: #fff; }
+th, td { border: 1px solid #b5bcc7; padding: 6px 10px; text-align: left; vertical-align: top; }
+th { background: #e3eaf5; }
+td.actions a { display: inline-block; margin-right: 10px; }
+a { color: #1a52a8; }
+a.button, button { display: inline-block; font-size: 15px; padding: 7px 16px; color: #fff; background: #2b4c7e;
+    border: none; border-radius: 4px; text-decoration: none; cursor: pointer; }
+button.danger { background: #b3261e; }
+form.filter { margin: 12px 0; }
+select, input[type=text], input[type=date], input[type=number] { font-size: 15px; padding: 5px 8px; min-width: 280px; }
+form.filter select { min-width: 0; }
+.field { margin-bottom: 14px; }
+.field > label, .field > .label { display: block; margin-bottom: 4px; font-weight: bold; }
+label.inline { display: inline-block; margin-right: 18px; font-weight: normal; }
+.field-error { display: block; color: #b3261e; margin-top: 3px; }
+.hint { display: block; color: #555; font-size: 14px; margin-top: 3px; }
+.buttons { margin-top: 18px; }
+.buttons a { margin-left: 14px; }
+.message { padding: 8px 12px; border-radius: 4px; }
+.message.success { background: #e3f4e5; color: #17652a; }
+.message.error { background: #fde7e5; color: #b3261e; }
+.warning { color: #b3261e; }
